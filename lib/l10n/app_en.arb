@@ -1,0 +1,175 @@
+{
+  "@@locale": "en",
+  "appName": "Spiritual Mantra",
+  "@appName": {
+    "description": "The application name"
+  },
+  "welcome": "Welcome",
+  "@welcome": {
+    "description": "Welcome message"
+  },
+  "login": "Login",
+  "@login": {
+    "description": "Login button text"
+  },
+  "register": "Register",
+  "@register": {
+    "description": "Register button text"
+  },
+  "email": "Email",
+  "@email": {
+    "description": "Email label"
+  },
+  "password": "Password",
+  "@password": {
+    "description": "Password label"
+  },
+  "name": "Name",
+  "@name": {
+    "description": "Name label"
+  },
+  "forgotPassword": "Forgot Password?",
+  "@forgotPassword": {
+    "description": "Forgot password link"
+  },
+  "home": "Home",
+  "@home": {
+    "description": "Home screen title"
+  },
+  "mantras": "Mantras",
+  "@mantras": {
+    "description": "Mantras screen title"
+  },
+  "sadhna": "Sadhna",
+  "@sadhna": {
+    "description": "Sadhna screen title"
+  },
+  "progress": "Progress",
+  "@progress": {
+    "description": "Progress screen title"
+  },
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile screen title"
+  },
+  "selectProblem": "Select Your Life Problem",
+  "@selectProblem": {
+    "description": "Problem selection title"
+  },
+  "financialStress": "Financial Stress",
+  "@financialStress": {
+    "description": "Financial stress problem"
+  },
+  "careerConfusion": "Career Confusion",
+  "@careerConfusion": {
+    "description": "Career confusion problem"
+  },
+  "relationshipIssues": "Relationship Issues",
+  "@relationshipIssues": {
+    "description": "Relationship issues problem"
+  },
+  "healthAnxiety": "Health & Anxiety",
+  "@healthAnxiety": {
+    "description": "Health and anxiety problem"
+  },
+  "innerPeace": "Inner Peace / Focus",
+  "@innerPeace": {
+    "description": "Inner peace problem"
+  },
+  "startSadhna": "Start Sadhna",
+  "@startSadhna": {
+    "description": "Start sadhna button"
+  },
+  "dayProgress": "Day {day} of {total}",
+  "@dayProgress": {
+    "description": "Day progress text",
+    "placeholders": {
+      "day": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "premium": "Premium",
+  "@premium": {
+    "description": "Premium label"
+  },
+  "free": "Free",
+  "@free": {
+    "description": "Free label"
+  },
+  "selectLanguage": "Select Language",
+  "@selectLanguage": {
+    "description": "Language selection screen title"
+  },
+  "chooseLanguageSubtitle": "Choose your app's language",
+  "@chooseLanguageSubtitle": {
+    "description": "Language selection subtitle"
+  },
+  "language": "Language",
+  "@language": {
+    "description": "Language settings label"
+  },
+  "account": "Account",
+  "@account": {
+    "description": "Account section label"
+  },
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout button"
+  },
+  "languageChangedTo": "Language changed to {name}",
+  "@languageChangedTo": {
+    "description": "Snackbar when language is changed",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeGreeting": "Jai Shree Ram",
+  "homeWelcomeUser": "{greeting}, {name}",
+  "@homeWelcomeUser": {
+    "description": "Home header: Hindu greeting and user name",
+    "placeholders": {
+      "greeting": { "type": "String" },
+      "name": { "type": "String" }
+    }
+  },
+  "mainSlogan": "Mantra has solutions for every life problem",
+  "searchMantrasPlaceholder": "Search Mantras or Deities",
+  "reciteNow": "Recite Now",
+  "mantrasByDeities": "Mantras By Deities",
+  "howMantraHelpsTitle": "How does Mantra help?",
+  "howMantraHelpsBody": "Every mantra activates a particular energy that provides peace and balance to your mind and body. Regular chanting brings positivity and mental clarity in your life.",
+  "craftedInBharat": "Crafted with ❤️ in Bharat",
+  "explore": "Explore",
+  "settings": "Settings",
+  "deityShiva": "Shiva",
+  "deityBrahma": "Brahma",
+  "deityLakshmi": "Lakshmi",
+  "deityGanesh": "Ganesh",
+  "deityHanuman": "Hanuman",
+  "deitySaraswati": "Saraswati",
+  "editProfile": "Edit Profile",
+  "save": "Save",
+  "phone": "Phone",
+  "profileUpdated": "Profile updated successfully",
+  "birthDate": "Birth Date",
+  "birthTime": "Birth Time",
+  "gender": "Gender",
+  "selectBirthDate": "Select birth date",
+  "selectBirthTime": "Select birth time",
+  "selectGender": "Select gender",
+  "male": "Male",
+  "female": "Female",
+  "other": "Other",
+  "changePhoto": "Change Photo",
+  "takePhoto": "Take Photo",
+  "chooseFromGallery": "Choose from Gallery",
+  "uploadingPhoto": "Uploading photo…",
+  "photoUpdated": "Photo updated",
+  "uploadFailed": "Upload failed. Try again."
+}

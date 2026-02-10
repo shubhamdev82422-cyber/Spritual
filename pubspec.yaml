@@ -1,0 +1,97 @@
+name: spiritual_mantra_app
+description: A spiritual mantra app with BLoC, localization, and beautiful animations
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management - BLoC
+  flutter_bloc: ^8.1.3
+  equatable: ^2.0.5
+  
+  # HTTP & API
+  dio: ^5.4.0
+  retrofit: ^4.0.3
+  json_annotation: ^4.8.1
+  
+  # Local Storage
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # Authentication
+  flutter_secure_storage: ^9.0.0
+  
+  # AdMob
+#  google_mobile_ads: ^4.0.0
+  
+  # In-App Purchases
+#  in_app_purchase: ^3.1.11
+  
+  # UI Components
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.0
+  shimmer: ^3.0.0
+  lottie: ^2.7.0
+  convex_bottom_bar: ^3.2.0
+  
+  # Media
+  image_picker: ^1.0.7
+
+  # Utils
+  intl: ^0.20.2
+  uuid: ^4.2.1
+  connectivity_plus: ^5.0.2
+  
+  # Audio
+  just_audio: ^0.9.36
+  audio_service: ^0.18.10
+  
+  # Notifications
+#  flutter_local_notifications: ^16.3.0
+  
+  # Dependency Injection
+  get_it: ^7.6.4
+  
+  # Animations
+  animations: ^2.0.8
+  flutter_animate: ^4.3.0
+  
+  # Fonts
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  bloc_test: ^9.1.5
+  mockito: ^5.4.4
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+  hive_generator: ^2.0.1
+  flutter_launcher_icons: ^0.14.4
+
+# Generate app icons from assets/icons/app_logo.png (run: dart run flutter_launcher_icons)
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/app_logo.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/
+    - assets/images/gods/
+    - assets/icons/
+    - assets/animations/
+    - assets/audio/

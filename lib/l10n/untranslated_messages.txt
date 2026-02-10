@@ -1,0 +1,64 @@
+{
+  "bn": [
+    "changePhoto",
+    "takePhoto",
+    "chooseFromGallery",
+    "uploadingPhoto",
+    "photoUpdated",
+    "uploadFailed"
+  ],
+
+  "gu": [
+    "changePhoto",
+    "takePhoto",
+    "chooseFromGallery",
+    "uploadingPhoto",
+    "photoUpdated",
+    "uploadFailed"
+  ],
+
+  "hi": [
+    "changePhoto",
+    "takePhoto",
+    "chooseFromGallery",
+    "uploadingPhoto",
+    "photoUpdated",
+    "uploadFailed"
+  ],
+
+  "kn": [
+    "changePhoto",
+    "takePhoto",
+    "chooseFromGallery",
+    "uploadingPhoto",
+    "photoUpdated",
+    "uploadFailed"
+  ],
+
+  "mr": [
+    "changePhoto",
+    "takePhoto",
+    "chooseFromGallery",
+    "uploadingPhoto",
+    "photoUpdated",
+    "uploadFailed"
+  ],
+
+  "ta": [
+    "changePhoto",
+    "takePhoto",
+    "chooseFromGallery",
+    "uploadingPhoto",
+    "photoUpdated",
+    "uploadFailed"
+  ],
+
+  "te": [
+    "changePhoto",
+    "takePhoto",
+    "chooseFromGallery",
+    "uploadingPhoto",
+    "photoUpdated",
+    "uploadFailed"
+  ]
+}
